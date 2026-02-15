@@ -7,9 +7,9 @@ body{margin:0;background:radial-gradient(1200px 800px at 20% 10%,#142046,transpa
 .actions{display:flex;gap:8px;flex-wrap:wrap}
 .meta{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}
 .pill{padding:8px 12px;border:1px solid rgba(255,255,255,.12);border-radius:999px;background:rgba(255,255,255,.06);color:var(--muted)}
-.card{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:18px;min-height:240px;box-shadow:0 18px 50px var(--shadow);cursor:pointer;position:relative;outline:none}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:18px;min-height:240px;box-shadow:0 18px 50px var(--shadow);cursor:pointer;outline:none}
 .card:focus{box-shadow:0 0 0 3px rgba(125,211,252,.35),0 18px 50px var(--shadow)}
-.hint{position:absolute;top:12px;right:12px;font-size:.85rem;color:rgba(232,238,252,.55)}
+.hint{position:static;display:block;margin:0 0 10px 0;text-align:right;font-size:.85rem;color:rgba(232,238,252,.55)}
 .face{font-size:1.35rem;line-height:1.35;white-space:pre-wrap}
 .back{color:#d7f7ff}
 .controls,.mark{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}
