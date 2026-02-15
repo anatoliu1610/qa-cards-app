@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QA Cards — What is QA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>QA Cards</h1>
+      <div class="actions">
+        <button id="shuffle" class="btn ghost">Перемешать</button>
+        <button id="reset" class="btn ghost">Сброс</button>
+      </div>
+    </header>
+
+    <section class="meta">
+      <div class="pill" id="progress">0 / 0</div>
+      <div class="pill" id="status">Готово</div>
+    </section>
+
+    <section class="card" id="card" tabindex="0" aria-label="Flashcard">
+      <div class="hint">Нажми, чтобы перевернуть</div>
+      <div class="face" id="front"></div>
+      <div class="face back" id="back" hidden></div>
+    </section>
+
+    <section class="controls">
+      <button id="prev" class="btn">← Назад</button>
+      <button id="flip" class="btn">Перевернуть</button>
+      <button id="next" class="btn">Дальше →</button>
+    </section>
+
+    <section class="mark">
+      <button id="known" class="btn ok">Знаю</button>
+      <button id="again" class="btn warn">Повторить</button>
+    </section>
+
+    <footer class="foot">
+      Основа: Mate academy • Урок “What is QA”
+    </footer>
+  </main>
+
+  <script src="cards.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
